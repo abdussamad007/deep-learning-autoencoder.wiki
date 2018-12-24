@@ -15,4 +15,18 @@ A feature is an individual measurable property or characteristic of a phenomenon
 4. **_In computer vision_**, there are a large number of possible features, such as edges and objects. 
 
 
-Autoencoder:
+### Autoencoder:
+
+An _**autoencoder**_ is a type of artificial neural network used to learn efficient data codings in an unsupervised manner.The aim of an autoencoder is to learn a representation (encoding) for a set of data, typically for dimensionality reduction. Along with the reduction side, a reconstructing side is learnt, where the autoencoder tries to generate from the reduced encoding a representation as close as possible to its original input, hence its name.
+
+### Different types of autoencoder
+1. Denoising autoencoder
+2. Sparse autoencoder
+3. Variational autoencoder (VAE)
+4. Contractive autoencoder (CAE)
+5. Vanilla autoencoder
+6. Multilayer autoencoder
+7. Convolutional autoencoder
+8. Regularized autoencoder
+
+ 
