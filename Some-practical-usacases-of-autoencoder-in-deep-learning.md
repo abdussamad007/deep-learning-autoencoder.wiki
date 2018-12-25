@@ -19,7 +19,7 @@ A feature is an individual measurable property or characteristic of a phenomenon
 
 An _**autoencoder**_ is a type of artificial neural network used to learn efficient data codings in an unsupervised manner.The aim of an autoencoder is to learn a representation (encoding) for a set of data, typically for dimensionality reduction. Along with the reduction side, a reconstructing side is learnt, where the autoencoder tries to generate from the reduced encoding a representation as close as possible to its original input, hence its name.
 
-### **Why we need autoencode?**
+### **Why we need autoencoder?**
 
 Auto encoders have an input layer, hidden layer, and an output layer. The input is forced to be as identical to the output, so its the hidden layer we are interested in.
 
